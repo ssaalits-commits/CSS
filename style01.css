@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #eee;
+}
+
+
+
+.container{
+    width: 800px;
+    margin:auto; /* vaba ruum servades ehk keskele */
+    background-color: #ffffff;
+}
+
+.header{
+background-color: #666;
+color: #fff;
+line-height: 100px;
+padding: 10px;
+margin: 0px;
+}
+
+.nav{
+    background-color: #000;
+    padding: 10px;
+}
+
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav ul{
+    height: 40px;
+    list-style-typ: none;
+}
+
+
+.nav li{
+    display: block;
+    float: left; /*joondab kastid vasakule */
+    line-height: 40px;
+    padding:0 10px 0 0;
+    /*padding-right: 10px; TEEB SAMA ASJA*/
+}
+
+.content{
+    padding: 10px 20px;
+}
+
+.content p, h2{
+    padding: 10px 0;
+}
+
+.content img{
+    width: 100%;
+}
+
+
+.content ul{
+    margin-left: 20px;
+}
+
+.footer{
+    background-color: #000;
+    line-height: 60px;
+    color: #fff;
+    padding-left: 20px;
+}
