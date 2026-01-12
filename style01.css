@@ -16,7 +16,7 @@ body{
 }
 
 .header{
-background-color: #666;
+background-color: #cf4343;
 color: #fff;
 line-height: 100px;
 padding: 10px;
@@ -24,7 +24,7 @@ margin: 0px;
 }
 
 .nav{
-    background-color: #000;
+    background-color: #a09999;
     padding: 10px;
 }
 
