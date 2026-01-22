@@ -1,16 +1,19 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Georgia, serif;
-}
+*{
+margin: 0;
+padding: 0;
 
+}
 
 .banner {
   height: 480px;
   padding: 80px;
   text-align: center;
   background: linear-gradient(to right, #c97b63, #3c7a7e);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center
+  
 }
 .header{
     background-image: url(https://as1.ftcdn.net/v2/jpg/06/85/27/34/1000_F_685273471_hRRUpiQvtalTsZIePQHf9tr5bSFoowpG.jpg);
@@ -19,13 +22,17 @@
     padding: 10px;
     margin: 0px;
 } 
-.content-right{
- float: right : 20%
+
+.left{
+  display: block;
+  float: left;
 }
-.content-left{
-    float:left: 
-    padding 10px;
+.right{
+  display: block; 
+  float: right;
 }
+
 .footer{
-background-color: yellow
+  background-color: rgba(0, 110, 255, 0.397)
+  
 }
